@@ -35,6 +35,16 @@ Punto de análisis:     Región Niño 3.4, Pacífico ecuatorial
 Ejecución recomendada: Google Colab con runtime CPU
 ```
 
++++ {"no-pdf": true}
+
+::::{dropdown} Resumen visual interactivo del cuaderno
+:::{embed} #resumen-visual-celda
+:remove-input: true
+:::
+::::
+
++++
+
 # Contexto y objetivo
 
 > Este archivo es el artículo principal del proyecto. Se escribe en MyST Markdown y admite la [tipografía estándar de markdown](https://mystmd.org/guide/typography) y numerosas [directivas y roles](https://mystmd.org/guide/syntax-overview). Las notas en formato de cita, como esta, explican la directiva que se muestra a continuación; bórralas cuando uses la plantilla.
@@ -123,7 +133,7 @@ p_e = 1-\mathrm{e}^{-t \lambda}
 Anomalía del Índice Oceánico Niño (ONI) a lo largo del tiempo, coloreada según la fase del ENOS (El Niño, La Niña o Neutral). La figura es la salida de la celda con la etiqueta `#| label: fig-enso` del cuaderno [`01_enos.ipynb`](./notebooks/01_enos.ipynb).
 ```
 
-La [Figura %s](#enso) muestra la alternancia entre fases cálidas y frías, con anomalías que superan de manera recurrente el umbral de ±0,5 °C. Entre las temporadas más recientes de la serie, el índice pasa de condiciones frías a finales de 2025 a un episodio cálido en desarrollo en 2026. Para interpretar esta información en términos de riesgo, consulta el cuaderno [CRC-006: Escenarios de riesgo ante el fenómeno El Niño 2026–2027](https://scr-ungrd.github.io/cuadernos-reproducibles-crc006/).
+La [Figura %s](#enso) muestra la alternancia entre fases cálidas y frías, con anomalías que superan de manera recurrente el umbral de ±0,5 °C. Entre las temporadas más recientes de la serie, el índice pasa de condiciones frías a finales de 2025 a un episodio cálido en desarrollo en 2026.
 
 # Limitaciones y recomendaciones
 

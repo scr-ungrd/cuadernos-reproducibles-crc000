@@ -4,4 +4,5 @@
 format: jb-book
 root: article
 chapters:
+  - file: notebooks/00_resumen_visual
   - file: notebooks/01_enos
